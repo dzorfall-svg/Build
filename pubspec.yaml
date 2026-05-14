@@ -1,0 +1,50 @@
+name: hologram_chat
+description: Hologram Chat App with Telegram Auth & Supabase
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Video & Audio
+  video_player: ^2.8.3
+  audioplayers: ^5.2.1
+
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # HTTP (Telegram API)
+  http: ^1.2.1
+
+  # Image/File Picker
+  image_picker: ^1.0.7
+  file_picker: ^6.1.1
+
+  # UI Helpers
+  animate_do: ^3.3.4
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  flutter_spinkit: ^5.2.0
+
+  # Local storage
+  shared_preferences: ^2.2.2
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/videos/
+    - assets/images/
